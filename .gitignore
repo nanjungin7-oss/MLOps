@@ -1,1 +1,22 @@
+# --- Python 관련 ---
+__pycache__/
+*.py[cod]
+*$py.class
 venv/
+model/
+mlruns/
+mlruns.db
+mlflow.db
+# DVC 내부 캐시 및 로컬 설정
+.dvc/cache
+.dvc/tmp
+.dvc/config.local
+# --- IDE 및 시스템 관련 ---
+.idea/
+.DS_Store
+# --- IDE 및 시스템 관련 ---
+.idea/
+.DS_Store
+# --- 데이터 및 로그 ---
+log
+data/*.csv
